@@ -1,10 +1,10 @@
 [project]
-name = "day5"
+name = "beyondresume"
 version = "0.1.0"
-description = "Add your description here"
+description = "AI-powered candidate evaluation, resume analysis , and ranking system"
 readme = "README.md"
 authors = [
-    { name = "Ananditakant Ojha", email = "ananditakantojha@gmail.com" }
+    { name = "Ananditakant Ojha" }
 ]
 requires-python = ">=3.14"
 dependencies = [
